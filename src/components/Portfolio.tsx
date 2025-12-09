@@ -36,15 +36,15 @@ export default function Portfolio() {
   }
 
   const allVideos = [
-    {
-      id: 1,
-      title: 'הופעה מקצועית - טל בן שבע',
-      description: 'הופעה מקצועית המציגה את הטווח הדרמטי והקולי של טל. ביצועים מרשימים המדגימים עומק רגשי וטכניקה מקצועית.',
-      video: '/videos/tal1.mp4',
-      poster: '/pictures/IMG_4417.webp',
-      tags: ['משחק', 'תפקיד ראשי', 'דרמה'],
-      featured: true,
-      badge: 'תפקיד ראשי'
+      {
+        id: 1,
+        title: 'הופעה מקצועית - טל בן שבע',
+        description: 'הופעה מקצועית המציגה את הטווח הדרמטי והקולי של טל. ביצועים מרשימים המדגימים עומק רגשי וטכניקה מקצועית.',
+        video: '/videos/tal1.mp4',
+        poster: '/pictures/IMG_4417.webp',
+        tags: ['משחק', 'תפקיד ראשי', 'דרמה'],
+        featured: true,
+        badge: 'תפקיד ראשי'
     }
   ]
 
