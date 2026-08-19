@@ -78,8 +78,8 @@ export default function Footer() {
         >
           <p>
             &copy; 2025 מאי בן שבע. כל הזכויות שמורות. |{' '}
-            <a href="#" target="_blank" rel="noopener noreferrer">
-              האתר שלי
+            <a href="https://maiweb.co.il" target="_blank" rel="noopener noreferrer">
+              נוצר ע״י Maiweb
             </a>
           </p>
         </motion.div>
